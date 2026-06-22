@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Signature Capital Properties | Exceptional Real Estate & Strategic Investments</title>
+    <meta name="description" content="Connecting discerning buyers and investors with premium luxury real estate opportunities that create long-term value. Exclusive property advisory and acquisitions.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header" id="mainHeader">
+        <a href="#" class="logo">
+            Silver Signature
+            <span>Capital Properties</span>
+        </a>
+        <nav>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#featured">Properties</a></li>
+                <li><a href="#why-invest">Agendas</a></li>
+                <li><a href="#insights">Insights</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <a href="#contact" class="btn btn-outline" style="padding: 0.8rem 1.8rem; font-size: 0.75rem;">Consultation</a>
+            <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="assets/hero.png" alt="Exquisite waterfront estate at dusk representing high-end luxury real estate">
+        </div>
+        <div class="hero-content">
+            <span class="hero-label">Private Brokerage & Portfolio Advisory</span>
+            <h1 class="hero-title">Exceptional Properties. <br><span>Strategic Investments.</span></h1>
+            <p class="hero-subheadline">Connecting discerning buyers and investors with premium real estate opportunities that create long-term value.</p>
+            <div class="hero-ctas">
+                <a href="#featured" class="btn btn-solid">Explore Properties</a>
+                <a href="#contact" class="btn btn-white">Book Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container about-grid">
+            <div class="about-image-wrapper reveal">
+                <img src="assets/about.png" alt="Sophisticated editorial corporate setting representing exclusive advisory" class="about-image">
+            </div>
+            <div class="about-content reveal" style="transition-delay: 0.2s;">
+                <span class="section-label">Trust & Discretion</span>
+                <h2 class="section-title">An Advisory Built on Trust and Performance</h2>
+                <p class="about-lead">We operate at the intersection of architecture and asset intelligence. Silver Signature Capital Properties provides tailored advisory services for high-net-worth families, institutional trusts, and sovereign funds.</p>
+                <p class="about-text">We navigate markets with precision, focusing on asset preservation and structural growth. Whether executing complex multi-jurisdictional acquisitions or scouting niche developments, our guidance remains absolute and aligned with your long-term capital preservation goals.</p>
+                
+                <div class="about-pillars">
+                    <div class="pillar-item">
+                        <h4>Residential</h4>
+                        <p>Curated architectural icons, from deep-coastal estates to ultra-exclusive metropolitan penthouses.</p>
+                    </div>
+                    <div class="pillar-item">
+                        <h4>Commercial</h4>
+                        <p>Institutional grade opportunities, high-yielding retail anchors, and premium development sites.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties Section -->
+    <section class="section featured" id="featured">
+        <div class="container">
+            <div class="featured-header reveal">
+                <div>
+                    <span class="section-label">Curated Showcase</span>
+                    <h2 class="section-title" style="margin-bottom: 0;">Signature Holdings</h2>
+                </div>
+                <ul class="featured-filter" id="filterNav">
+                    <li><button class="filter-btn active" data-filter="all">All Properties</button></li>
+                    <li><button class="filter-btn" data-filter="residential">Residential</button></li>
+                    <li><button class="filter-btn" data-filter="commercial">Commercial</button></li>
+                    <li><button class="filter-btn" data-filter="investment">Investment</button></li>
+                </ul>
+            </div>
+
+            <div class="properties-showcase" id="propertiesContainer">
+                
+                <!-- Property 1: Coastline Villa -->
+                <article class="property-block layout-left reveal" data-category="residential" id="prop1">
+                    <a href="javascript:void(0)" class="property-img-link" onclick="openPropertyModal(1)">
+                        <div class="property-img-wrapper">
+                            <img src="assets/prop1.png" alt="Sleek monolithic concrete villa overlooking the Big Sur coast" class="property-image">
+                        </div>
+                    </a>
+                    <div class="property-details">
+                        <span class="property-category">Residential</span>
+                        <h3 class="property-name">The Obsidian Coastline Villa</h3>
+                        <p class="property-location">Big Sur, California</p>
+                        <p class="property-desc">An architectural marvel carved into the rugged cliffs of Big Sur. Features a monolithic concrete facade, full-height motorized glass systems, and direct, secure private beach access.</p>
+                        <div class="property-meta">
+                            <div class="property-price">
+                                <span>Starting Price</span>
+                                $18,500,000
+                            </div>
+                            <a href="javascript:void(0)" class="property-link" onclick="openPropertyModal(1)">Inspect Property</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Property 2: Classical Penthouse -->
+                <article class="property-block layout-right reveal" data-category="residential investment" id="prop2">
+                    <div class="property-details">
+                        <span class="property-category">Residential &bull; Investment</span>
+                        <h3 class="property-name">The Neo-Classical Penthouse</h3>
+                        <p class="property-location">Milan, Italy</p>
+                        <p class="property-desc">Situated in the historic heart of Milan's Brera district. Blends structural historical preservation with Italian minimalist interiors, custom copper fittings, and cathedral-view terraces.</p>
+                        <div class="property-meta">
+                            <div class="property-price">
+                                <span>Starting Price</span>
+                                &euro;12,400,000
+                            </div>
+                            <a href="javascript:void(0)" class="property-link" onclick="openPropertyModal(2)">Inspect Property</a>
+                        </div>
+                    </div>
+                    <a href="javascript:void(0)" class="property-img-link" onclick="openPropertyModal(2)">
+                        <div class="property-img-wrapper">
+                            <img src="assets/prop2.png" alt="Luxurious modern apartment interior in Milan with high ceilings" class="property-image">
+                        </div>
+                    </a>
+                </article>
+
+                <!-- Property 3: Brutalist Sanctuary -->
+                <article class="property-block layout-full reveal" data-category="commercial investment" id="prop3">
+                    <a href="javascript:void(0)" class="property-img-link" onclick="openPropertyModal(3)">
+                        <div class="property-img-wrapper">
+                            <img src="assets/prop3.png" alt="Modern woodland architecture blending stone, glass and surrounding forest" class="property-image">
+                        </div>
+                    </a>
+                    <div class="property-details">
+                        <div>
+                            <span class="property-category">Commercial &bull; Investment</span>
+                            <h3 class="property-name">The Brutalist Forest Sanctuary</h3>
+                            <p class="property-location">Black Forest, Germany</p>
+                            <p class="property-desc">An exclusive retreat designed for administrative or collaborative usage. Uses raw-cast structures, sustainable timber foundations, and dynamic passive heating, set in absolute privacy.</p>
+                        </div>
+                        <div style="height: 100%; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-end;">
+                            <div class="property-price" style="text-align: right; width: 100%; margin-bottom: 2rem;">
+                                <span>Starting Price</span>
+                                &euro;9,800,000
+                            </div>
+                            <a href="javascript:void(0)" class="btn btn-solid" style="align-self: flex-start;" onclick="openPropertyModal(3)">Request Full Dossier</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Invest With Us Section -->
+    <section class="section why-invest" id="why-invest">
+        <div class="container">
+            <span class="section-label">Investment Philosophy</span>
+            <div class="why-grid">
+                <div class="why-left reveal">
+                    <h2 class="why-lead-title">Protecting Capital. <br><span>Creating Long-Term Real Estate Value.</span></h2>
+                    <p style="margin-bottom: 2.5rem;">Luxury real estate goes beyond mere bricks and mortar. It functions as a robust asset class requiring high structural standards, geopolitical stability, and precise entry points.</p>
+                    <a href="#contact" class="btn btn-outline">Our Advisory Criteria</a>
+                </div>
+                <div class="why-right reveal" style="transition-delay: 0.2s;">
+                    
+                    <div class="invest-card">
+                        <span class="invest-num">01</span>
+                        <h3 class="invest-title">Market Intelligence</h3>
+                        <p>Our advisors leverage off-market databases, institutional capital flows, and deep relationships to locate undervalued assets prior to public listings.</p>
+                    </div>
+
+                    <div class="invest-card">
+                        <span class="invest-num">02</span>
+                        <h3 class="invest-title">Strategic Investment Guidance</h3>
+                        <p>We align your real estate portfolio with complex asset-management goals, integrating cross-border advisory, tax structures, and financing.</p>
+                    </div>
+
+                    <div class="invest-card">
+                        <span class="invest-num">03</span>
+                        <h3 class="invest-title">Exclusive Capital Network</h3>
+                        <p>Joining Silver Signature grants private client status, establishing direct links to private institutional projects and structured real estate pools.</p>
+                    </div>
+
+                    <div class="invest-card">
+                        <span class="invest-num">04</span>
+                        <h3 class="invest-title">Discreet Transaction Advisory</h3>
+                        <p>We safeguard client privacy, executing transactions under strict confidentiality agreements, and ensuring complete anonymity.</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Insights Section -->
+    <section class="section insights" id="insights">
+        <div class="container">
+            <span class="section-label">Market Intelligence</span>
+            <h2 class="section-title" style="margin-bottom: 2rem;">Investment Insights</h2>
+            
+            <div class="insights-grid">
+                <div class="insights-list reveal">
+                    
+                    <article class="insight-article">
+                        <span class="insight-date">June 2026 &bull; Global Markets</span>
+                        <h3 class="insight-title"><a href="javascript:void(0)" class="insight-link">The Migration of Private Wealth to Prime Coastal Real Estate</a></h3>
+                        <p class="insight-summary">An in-depth review of private capital migration patterns toward coastal residential properties, analyzing yields, resilience, and climate-positive design Premiums.</p>
+                        <a href="javascript:void(0)" class="insight-read-more">Read Publication</a>
+                    </article>
+
+                    <article class="insight-article">
+                        <span class="insight-date">May 2026 &bull; Commercial Advisory</span>
+                        <h3 class="insight-title"><a href="javascript:void(0)" class="insight-link">Hedging Inflation Through Triple-Net Commercial Leases</a></h3>
+                        <p class="insight-summary">Why major sovereign wealth structures are realigning portfolios to include high-grade corporate triple-net leases in secondary European financial centers.</p>
+                        <a href="javascript:void(0)" class="insight-read-more">Read Publication</a>
+                    </article>
+
+                    <article class="insight-article">
+                        <span class="insight-date">April 2026 &bull; Green Value</span>
+                        <h3 class="insight-title"><a href="javascript:void(0)" class="insight-link">The Financial Return of Net-Zero Luxury Residences</a></h3>
+                        <p class="insight-summary">Examining certified passive energy-generating luxury estates, showcasing their superior capital appreciation and market demand amongst UHNW buyers.</p>
+                        <a href="javascript:void(0)" class="insight-read-more">Read Publication</a>
+                    </article>
+
+                </div>
+
+                <div class="insights-featured-image-wrapper reveal" style="transition-delay: 0.2s;">
+                    <img src="assets/insight.png" alt="Elegant detail of bronze paneling and granite on a building facade" class="insights-featured-image">
+                    <div class="insights-overlay-card">
+                        <span class="insight-date">Featured Report</span>
+                        <h4>Q3 2026 Global Capital Flow Analysis</h4>
+                        <p>Access our confidential breakdown on macroeconomic trends shaping luxury acquisitions in core capital corridors.</p>
+                        <button class="btn btn-solid" style="width: 100%;" onclick="openInsightsRequest()">Request Report</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Trust Section -->
+    <section class="section client-trust" id="trust">
+        <div class="container">
+            <span class="section-label" style="color: var(--bronze);">Client Partnerships</span>
+            <h2 class="section-title">Established Value. Quiet Distinction.</h2>
+            
+            <div class="carousel-container reveal">
+                <div class="carousel-track-wrapper">
+                    <div class="carousel-track" id="carouselTrack">
+                        
+                        <!-- Slide 1 -->
+                        <div class="carousel-slide">
+                            <div class="quote-icon">&ldquo;</div>
+                            <blockquote class="quote-text">Silver Signature did not just locate a residential listing; they fully grasped our investment goals and presented off-market options that matched our criteria.</blockquote>
+                            <cite class="quote-author">Principal Officer</cite>
+                            <span class="quote-role">Geneva Wealth Advisors</span>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="carousel-slide">
+                            <div class="quote-icon">&ldquo;</div>
+                            <blockquote class="quote-text">Their focus on privacy, coupled with transaction management, allowed our firm to acquire the Milan penthouse smoothly. Exceptional professionalism.</blockquote>
+                            <cite class="quote-author">Managing Partner</cite>
+                            <span class="quote-role">Aegis Capital Group</span>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="carousel-slide">
+                            <div class="quote-icon">&ldquo;</div>
+                            <blockquote class="quote-text">An exemplary partner for property portfolios. Their insights on structural assets and long-term values changed how we allocate capital into modern commercial holdings.</blockquote>
+                            <cite class="quote-author">Private Investor</cite>
+                            <span class="quote-role">Singapore Sovereign Equity</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="carousel-nav">
+                    <button class="carousel-arrow" id="carouselPrev" aria-label="Previous Slide">
+                        <svg viewBox="0 0 32 16"><path d="M32 7H3.83l5.59-5.59L8 0 0 8l8 8 1.41-1.41L3.83 9H32z"/></svg>
+                    </button>
+                    <div class="carousel-indicators" id="carouselIndicators">
+                        <!-- Generated Dynamically -->
+                    </div>
+                    <button class="carousel-arrow" id="carouselNext" aria-label="Next Slide">
+                        <svg viewBox="0 0 32 16" style="transform: rotate(180deg);"><path d="M32 7H3.83l5.59-5.59L8 0 0 8l8 8 1.41-1.41L3.83 9H32z"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Consultation Section -->
+    <section class="section contact" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info reveal">
+                <span class="section-label">Contact & Advisory</span>
+                <h2 class="section-title">Schedule a Private Session</h2>
+                <p class="contact-lead">Contact us today and let our experts help you find the perfect investment opportunity.</p>
+                
+                <ul class="contact-details-list">
+                    <li>
+                        <span class="contact-item-label">Corporate Headquarters</span>
+                        <address class="contact-item-value" style="font-style: normal; line-height: 1.4; font-size: 1.4rem;">
+                            Al Kifaf Commercial Building &bull; BurJuman<br>
+                            Dubai, UAE
+                        </address>
+                    </li>
+                    <li>
+                        <span class="contact-item-label">Direct Communication</span>
+                        <a href="tel:+971527624803" class="contact-item-value">+971 52 762 4803</a>
+                    </li>
+                    <li>
+                        <span class="contact-item-label">Advisory Inquiries</span>
+                        <a href="mailto:info@silversignatureproperties.com" class="contact-item-value">info@silversignatureproperties.com</a>
+                    </li>
+                    <li>
+                        <span class="contact-item-label">Direct WhatsApp Channel</span>
+                        <a href="https://wa.me/971527624803" target="_blank" rel="noopener" class="contact-item-value">Secure Chat Advisory</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="contact-form-wrapper reveal" style="transition-delay: 0.2s;">
+                <h3 class="contact-form-title">Consultation Request</h3>
+                <form id="consultationForm" action="#" method="POST" onsubmit="handleFormSubmit(event)">
+                    
+                    <div class="form-group">
+                        <input type="text" id="formName" class="form-input" placeholder=" " required autocomplete="name">
+                        <label for="formName" class="form-label">Full Name</label>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" id="formEmail" class="form-input" placeholder=" " required autocomplete="email">
+                        <label for="formEmail" class="form-label">Email Address</label>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="tel" id="formPhone" class="form-input" placeholder=" " required autocomplete="tel">
+                        <label for="formPhone" class="form-label">Direct Contact Number</label>
+                    </div>
+
+                    <div class="form-group form-select-wrapper">
+                        <select id="formService" class="form-select" required>
+                            <option value="" disabled selected hidden></option>
+                            <option value="residential">Residential Acquisitions</option>
+                            <option value="commercial">Commercial Investments</option>
+                            <option value="portfolio">Portfolio Management</option>
+                            <option value="offmarket">Off-Market Brokerage</option>
+                        </select>
+                        <label for="formService" class="form-label">Primary Advisory Need</label>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea id="formMessage" class="form-textarea" placeholder=" " required></textarea>
+                        <label for="formMessage" class="form-label">Dossier Request & Portfolio Details</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-solid" style="width: 100%;">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <h3>Silver Signature</h3>
+                <p>Establishing value, building legacies. A premier private real estate investment advisory.</p>
+            </div>
+            <div>
+                <h4 class="footer-title">Portfolio Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">About Advisory</a></li>
+                    <li><a href="#featured">Signature Holdings</a></li>
+                    <li><a href="#why-invest">Our Criteria</a></li>
+                    <li><a href="#insights">Insights Journal</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Communication</h4>
+                <ul class="footer-links">
+                    <li><a href="#contact">Consultation Request</a></li>
+                    <li><a href="tel:+971527624803">Direct Dial</a></li>
+                    <li><a href="mailto:info@silversignatureproperties.com">Direct Mail</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p class="copyright">&copy; 2026 Silver Signature Capital Properties. All rights reserved. Strategic Investment Advisory. Private Brokerage.</p>
+            <div class="footer-socials">
+                <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://bloomberg.com" target="_blank" rel="noopener">Bloomberg Terminal</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Property Details Inspection Modal -->
+    <div class="modal" id="propertyModal">
+        <button class="modal-close-btn" id="modalCloseBtn" onclick="closePropertyModal()" aria-label="Close Modal">&times;</button>
+        <div class="modal-container">
+            <div class="modal-grid">
+                <div class="modal-gallery">
+                    <img id="modalImg" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <div class="modal-header-info">
+                        <span class="modal-category" id="modalCat">Category</span>
+                        <h4 class="modal-title" id="modalTitle">Property Title</h4>
+                        <p class="modal-location" id="modalLoc">Location</p>
+                    </div>
+
+                    <ul class="modal-specs-list" id="modalSpecs">
+                        <!-- Specs populated by JS -->
+                    </ul>
+
+                    <div class="modal-action-block">
+                        <div class="modal-price" id="modalPrice">
+                            <span>Valuation</span>
+                            $0
+                        </div>
+                        <button class="btn btn-solid" onclick="requestModalDossier()">Request Confidential Dossier</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
